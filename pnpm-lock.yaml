@@ -1138,8 +1138,8 @@ packages:
     resolution: {integrity: sha512-vfD3pmTzGpufjScBh50YHKzEu2lxBWhVEHsNGoEXmCmn2hKGfeNLYMzCJpe8cD7gqX7TJluOVpBkAequ6dgMmA==}
     engines: {node: '>=4'}
 
-  semver@7.7.4:
-    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1513,7 +1513,7 @@ snapshots:
       resolve.exports: 2.0.3
       rollup: 4.59.0
       rollup-plugin-esbuild: 6.2.1(esbuild@0.27.3)(rollup@4.59.0)
-      semver: 7.7.4
+      semver: 7.8.6
       send: 0.19.2
       tar: 7.5.9
       tar-stream: 3.1.8
@@ -2353,7 +2353,7 @@ snapshots:
       extend-shallow: 2.0.1
       kind-of: 6.0.3
 
-  semver@7.7.4: {}
+  semver@7.8.6: {}
 
   send@0.19.2:
     dependencies:
